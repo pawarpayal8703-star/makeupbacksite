@@ -1,4 +1,4 @@
-const User = require('../models/User');
+const User = require('../models/user');
 const Booking = require('../models/Booking');
 const Feedback = require('../models/Feedback');
 
